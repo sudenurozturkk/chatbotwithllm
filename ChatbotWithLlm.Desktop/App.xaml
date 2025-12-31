@@ -1,0 +1,12 @@
+﻿<Application x:Class="ChatbotWithLlm.Desktop.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:ChatbotWithLlm.Desktop"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <local:RoleToUserVisibilityConverter x:Key="RoleToUserVisibilityConverter" />
+        <local:RoleToAssistantVisibilityConverter x:Key="RoleToAssistantVisibilityConverter" />
+        <local:InverseBooleanConverter x:Key="InverseBooleanConverter" />
+        <local:StringToVisibilityConverter x:Key="StringToVisibilityConverter" />
+    </Application.Resources>
+</Application>
